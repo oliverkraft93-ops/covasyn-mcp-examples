@@ -1,40 +1,19 @@
-# CovaSyn MCP Examples
+# CovaSyn MCP examples (retired)
 
-Configuration snippets for connecting [CovaSyn](https://www.covasyn.com) to common Model Context Protocol clients.
+The configuration examples that used to live here are outdated and have been removed. Please do not use copies of them: they referred to an npm package and an API address that CovaSyn does not operate.
 
-CovaSyn delivers verified chemistry and analytics evaluations for pharma, biotech and chemical labs: impurity assessment under ICH M7, stability under ICH Q1, spectra interpretation, method development and more. Every result comes with its method and limits stated, so your experts can check and sign it off.
+If you copied one of those files, remove the `covasyn` entry from your client configuration.
 
-## Benchmark headline
+## Where to go instead
 
-On the **MolecularIQ benchmark** (Klambauer Lab, JKU Linz, 3,540 symbolically verified chemistry tasks), results were 14 to 41 % correct without CovaSyn and 76 to 92 % with CovaSyn. Methodology: [covasyn.com/en/benchmark](https://www.covasyn.com/en/benchmark).
-
-## What's in here
-
-| Example | Client | Description |
-|---------|--------|-------------|
-| [claude-desktop/](./claude-desktop/) | Claude Desktop | `claude_desktop_config.json` snippet |
-| [cursor/](./cursor/) | Cursor IDE | `.cursor/mcp.json` snippet |
-| [vscode/](./vscode/) | VS Code with MCP extension | `settings.json` snippet |
-| [python-agent/](./python-agent/) | Custom Python agent | minimal stdio MCP client |
-| [typescript-agent/](./typescript-agent/) | Custom TypeScript agent | minimal MCP TS client |
-| [curl/](./curl/) | Direct HTTP | shell snippets for connecting |
-
-## Getting access
-
-Create an account at [workspace.covasyn.com](https://workspace.covasyn.com/en/auth/signup) and generate a key under API keys. Plans and terms are shown in the workspace.
-
-If you would rather receive the finished evaluation than run it yourself, or need it inside your own infrastructure, maintained by CovaSyn: [book an introductory call](https://www.covasyn.com/en/kennenlernen).
-
-## Compliance posture
-
-Designed for GxP environments (EU Annex 11, 21 CFR Part 11), with audit trail and EU data residency. Details: [covasyn.com/en/trust](https://www.covasyn.com/en/trust).
+- Current setup guide: [covasyn.com/en/software/docs/mcp](https://covasyn.com/en/software/docs/mcp)
+- Server address: `https://mcp.covasyn.com/mcp`
+- CovaSyn on GitHub: [github.com/CovaSyn](https://github.com/CovaSyn)
 
 ## License
 
-The example snippets in this repository are released under the [MIT License](./LICENSE).
-
-CovaSyn itself is commercial software and is operated and maintained by CovaSyn GmbH. See [covasyn.com](https://www.covasyn.com) for terms.
+[MIT](./LICENSE). CovaSyn itself is commercial software, operated and maintained by CovaSyn GmbH, Leipzig.
 
 ## Questions
 
-oliver.kraft@covasyn.com
+support@covasyn.com
